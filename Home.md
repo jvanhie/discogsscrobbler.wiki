@@ -3,7 +3,7 @@ This Android app provides a convenient way of browsing Discogs and managing your
 
 This is a one man hobby project, but I use this app myself extensively, so it's in my best interest to keep everything working as smooth as possible. This does imply that I try to use this app as a testing ground for Android features and libraries I want to try out, so if you're wondering, "did it really have to be implemented like this?" -yes.
 
-Both Last.fm and Discogs collection support can be disabled, so that if you don't have accounts for any of these services, you can still search the entire Discogs catalog, but without images (see further).
+Both Last.fm and Discogs collection support can be disabled, so that if you don't have accounts for any of these services, you can still search the entire Discogs catalog, but without images (see further). _After August 15 2014 the Discogs search API will not allow queries without an account, so the app becomes mightily pointless without a Discogs Account_
 
 ##limitations
 ###Images
