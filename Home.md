@@ -7,7 +7,7 @@ Both Last.fm and Discogs collection support can be disabled, so that if you don'
 
 ##limitations
 ###Images
-Without a discogs login and password, images will not load. This is due to the fact that Discogs has changed their usage policy so that for api calls to images a user needs to be authenticated and all users of one app can only download 1000 images per day. This app tries to rudimentary load balance it's users so that the image limit is less strict, but you can even choose to use or create your own api key so that you don't have to worry about this limit.
+Without a discogs login and password, images will not load. This is due to the fact that Discogs has changed their usage policy so that for api calls to images a user needs to be authenticated and all users of one app can only download 1000 images per day. This app tries to rudimentary load balance its users so that the image limit is less strict, but you can even choose to use or create your own api key so that you don't have to worry about this limit.
 
 ###Price suggestions
 Discogs has a nifty feature, where it can provide suggested retail values for most releases, depending on the quality. But since this is a seller feature, you need to minimally complete your discogs seller profile before it is enabled in the Discogs API.
